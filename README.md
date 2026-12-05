@@ -23,21 +23,6 @@ Try the application:
 
 [Open NeuroVerse Live Demo](https://eye-nav-eye-controlled-computer-acc.vercel.app/#/demo)
 
----
-
-## 📸 Project Screenshots
-
-### 1. NeuroVerse Dashboard
-![NeuroVerse Dashboard](Dashboard.png)
-
-### 2. Eye Tracking Calibration
-![Calibration Interface](calibration.png)
-
-### 3. Live Interaction Demo
-![Live Demo](Live%20demo.png)
-
----
-
 ## ✨ Key Features
 
 | Feature | Description |
