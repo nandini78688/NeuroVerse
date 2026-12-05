@@ -17,12 +17,6 @@ NeuroVerse explores an alternative approach by combining computer vision, eye tr
 
 **Our Mission:** To explore affordable, intelligent, and accessible digital interaction through multimodal AI technologies.
 
-## 🚀 Live Demo
-
-Try the application:
-
-[Open NeuroVerse Live Demo](https://eye-nav-eye-controlled-computer-acc.vercel.app/#/demo)
-
 ## ✨ Key Features
 
 | Feature | Description |
